@@ -386,6 +386,70 @@ TYPE : OIL NATURAL🏆`,
 
       products: [
          {
+          id: "CHERRY GELATO🍒",
+          flag: "🇺🇸",
+          name: "CHERRY GELATO🍒 ",
+          farm: "DexterSelection 🧤",
+          promoEligible: true,
+          type: "🇺🇸 Cali US",
+          image: "ProductCGO.jpg",
+          video: "VideoCGO.mp4",
+          description: `TOP SHELF PRENIUM🏆 
+Goût : cerise, fruits rouges, notes crémeuses et légèrement terreuses.
+
+Odeur : fruitée, sucrée, parfois légèrement gazeuse.
+
+Effets : euphorie, relaxation physique, sensation de bien-être.`,
+          tarifs: [
+            { weight: "5g", price: 50.0 },
+            { weight: "10g", price: 90.0 },
+            { weight: "25g", price: 170.0 },
+            { weight: "50g", price: 300.0 },
+            { weight: "100g", price: 570.0 },
+          ],
+        },
+         {
+          id: "COTTON CANDY RUNTZ🍭",
+          flag: "🇺🇸",
+          name: "COTTON CANDY RUNTZ🍭 ",
+          farm: "DexterSelection 🧤",
+          promoEligible: true,
+          type: "🇺🇸 Cali US",
+          image: "ProductCGO.jpg",
+          video: "VideoCGO.mp4",
+          description: `TOP SHELF PRENIUM🏆 
+Goût : sucré, barbe à papa, bonbon et fruits.
+
+Odeur : fruitée, crémeuse, parfois légèrement terreuse.
+
+Effets : euphorie, relaxation corporelle et sensation de bien-être.`,
+          tarifs: [
+            { weight: "5g", price: 50.0 },
+            { weight: "10g", price: 90.0 },
+            { weight: "25g", price: 170.0 },
+            { weight: "50g", price: 300.0 },
+            { weight: "100g", price: 570.0 },
+          ],
+        },
+         {
+          id: "COTTON CANDY RUNTZ🍭",
+          flag: "🇺🇸",
+          name: "COTTON CANDY RUNTZ🍭 ",
+          farm: "DexterSelection 🧤",
+          promoEligible: true,
+          type: "🇺🇸 Cali US",
+          image: "ProductCCR.jpg",
+          video: "VideoCCR.mp4",
+          description: `TOP SHELF PRENIUM🏆`,
+          tarifs: [
+            { weight: "5g", price: 50.0 },
+            { weight: "10g", price: 90.0 },
+            { weight: "25g", price: 170.0 },
+            { weight: "50g", price: 300.0 },
+            { weight: "100g", price: 570.0 },
+          ],
+        },
+         {
           id: "SUPER BOOF🍒🍪",
           flag: "🇺🇸",
           name: "SUPER BOOF🍒🍪 ",
