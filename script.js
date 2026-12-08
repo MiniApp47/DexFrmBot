@@ -217,6 +217,32 @@ TYPE : OIL NATURAL🏆`,
 
       products: [
       {
+          id: "BUBBLES🍭",
+          flag: "🇲🇦",
+          name: "BUBBLES🍭",
+          farm: "🇲🇦STATIC PLASMA🇲🇦",
+          promoEligible: true,
+          type: "⚡️ Static",
+          image: "ProductBBB.jpg",
+          video: "VideoBBB.mp4",
+          description: `TYPE : PRENIUM JACOB FARMS🔥
+
+⚠️PRIX IMBATTABLE !!!
+
+Odeur : profil supposé fruité, sucré et résineux.
+
+Goût : notes de bonbons sucrés. 
+
+Effets : euphorie, relaxation corporelle et détente mentale.`,
+          tarifs: [
+            { weight: "5g", price: 60.0 },
+            { weight: "10g", price: 110.0 },
+            { weight: "25g", price: 170.0 },
+            { weight: "50g", price: 330.0 },
+            { weight: "100g", price: 650.0 },
+          ],
+        },
+      {
           id: "BLUCCI🫐",
           flag: "🇲🇦",
           name: "BLUCCI🫐",
@@ -631,6 +657,24 @@ Effets : euphorie, relaxation corporelle et sensation de bien-être.`,
       quality: "❄️ Zip",
       image: "CategZip.png",
       products: [
+        {
+          id: " 🇨🇴CARO COLOMBIA ANJ🇨🇴",
+          flag: "🇨🇴",
+          name: "🇨🇴CARO COLOMBIA ANJ🇨🇴",
+          farm: "DexterSelection 🧤",
+          promoEligible: true,
+          type: "❄️ Zip",
+          image: "ProductAN.png",
+          video: "VideoAN.mp4",
+          description: "TYPE : PUR 0,9💎 \n\n Effets : stimulation du système nerveux, euphorie, vigilance accrue et diminution temporaire de la fatigue.",
+          tarifs: [
+            { weight: "1b", price: 60.0 },
+            { weight: "3b", price: 120.0 },
+            { weight: "5b", price: 200.0 },
+            { weight: "10g", price: 280.0 },
+            { weight: "20g", price: 520.0 },
+          ],
+        },
         {
           id: " ÉCAILLE🇨🇴",
           flag: "🇨🇴",
