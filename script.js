@@ -153,6 +153,35 @@ TYPE : OIL NATURAL🏆`,
 
       products: [
         {
+          id: "🇲🇦JAUNE CANNA CLUB🇲🇦",
+          flag: "🇲🇦",
+          name: "🇲🇦JAUNE CANNA CLUB🇲🇦",
+          farm: "DexterSelection 🧤",
+          promoEligible: true,
+          type: "Hash",
+          image: "ProductJCC.jpg",
+          video: "VideoJCC.mp4",
+          videos: ["VideoJCC1.mp4"],
+          description: `🇲🇦JAUNE CANNA CLUB🇲🇦
+
+TYPE : MOUSSEUX TERRAIN🔥
+
+Odeur : terreuse, végétale et résineuse.
+
+Goût : notes boisées, épicées et légèrement herbacées.
+
+Effets : relaxation physique, détente mentale et euphorie.
+
+PRIX FOLIE EXTINCTION DE LA CONCURRENCE🔥🔥🔥`,
+          tarifs: [
+            { weight: "10g", price: 50.0 },
+            { weight: "25g", price: 90.0 },
+            { weight: "50g", price: 130.0 },
+            { weight: "100g", price: 240.0 },
+
+          ],
+        },
+       /*  {
           id: "LEMON CHERRY GELATO🍋🍒",
           flag: "🇺🇸",
           name: "LEMON CHERRY GELATO🍋🍒",
@@ -169,7 +198,7 @@ TYPE : OIL NATURAL🏆`,
             { weight: "100g", price: 280.0 },
 
           ],
-        },
+        }, */
         /* {
           id: "🇺🇸JAUNE MOUSSEUX🇺🇸",
           flag: "🇺🇸",
@@ -188,7 +217,7 @@ TYPE : OIL NATURAL🏆`,
 
           ],
         }, */
-        {
+       /*  {
           id: "🇲🇦JAUNE MOUSSEUX🇲🇦",
           flag: "🇲🇦",
           name: "🇲🇦JAUNE MOUSSEUX🇲🇦",
@@ -205,7 +234,7 @@ TYPE : OIL NATURAL🏆`,
             { weight: "100g", price: 280.0 },
 
           ],
-        },
+        }, */
       ],
     },
     {
